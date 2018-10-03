@@ -1,0 +1,1 @@
+[Voltar para o glossário](https://github.com/douglasfernandesjr/papAngular/wiki)
