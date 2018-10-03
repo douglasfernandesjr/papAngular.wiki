@@ -3,5 +3,24 @@
 Iniciar um projeto é relativamente simples, e está descrito [QuickStart](https://angular.io/guide/quickstart) do Angular.
 
 Antes de iniciar algumas informações importantes:
-* Tenha pelo menos a versão 8.x do node.js, e a versão 5.x do npm instalada.
+* Tenha pelo menos a **versão 8.x do node.js**, e a **versão 5.x do npm** instalado.
+* Não tem o node instalado? Faça o download [aqui](https://nodejs.org/en/), o npm será instalado junto.
+
+Para referência a branch utilizada é a **topicos/t1/p1**, esta é a branch vazia.
+
+O primeiro passo é instalar o [Angular CLI](https://github.com/angular/angular-cli) globalmente, a versão usada pra a criação deste projeto foi a 6.2.4.
+
+`npm install -g @angular/cli`
+
+O AngularCLI, é a ferramenta para administrar um ambiente de desenvolvimento Angular através da linha de comando, CLI significa Command-line Interface.
+
+Então para criarmos um novo projeto usamos:
+`ng new projeto`
+
+E para executar o projeto:
+
+`cd projeto`
+`ng serve --open`
+
+
 
