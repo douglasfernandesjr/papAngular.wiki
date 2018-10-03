@@ -15,11 +15,13 @@ O primeiro passo é instalar o [Angular CLI](https://github.com/angular/angular-
 O AngularCLI, é a ferramenta para administrar um ambiente de desenvolvimento Angular através da linha de comando, CLI significa Command-line Interface.
 
 Então para criarmos um novo projeto usamos:
+
 `ng new projeto`
 
 E para executar o projeto:
 
 `cd projeto`
+
 `ng serve --open`
 
 
