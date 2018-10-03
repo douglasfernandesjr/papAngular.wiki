@@ -24,7 +24,7 @@ E para executar o projeto:
 
 `ng serve --open`
 
-A branch final é **topicos/t1/p2**, para mais informações sobre sobre cada arquivo criado veja [aqui](https://angular.io/guide/quickstart).
+A branch final é **topicos/t1/p2**, para mais informações sobre cada arquivo criado veja [aqui](https://angular.io/guide/quickstart).
 
 Nos próximos tópicos iremos abordar melhor o que cada detalhe de um projeto Angular.
 
