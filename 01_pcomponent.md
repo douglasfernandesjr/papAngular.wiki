@@ -2,7 +2,9 @@
 
 Para referência a branch utilizada é a [**topicos/t2/p1**](https://github.com/douglasfernandesjr/papAngular/tree/topicos/t2/p1).
 
-Vamos criar o nosso primeiro componente, uma listagem de bolos. Todo código precisar estar dentro da pasta _`src\app`_.
+Vamos criar o nosso primeiro componente, uma listagem de bolos. Um _component_ é uma peça da sua aplicação, ela contém informação, lógica e o HTML para a exibição.
+
+Todo código precisar estar dentro da pasta _`src\app`_.
 
 Dentro da pasta do projeto digite:
 
@@ -47,6 +49,8 @@ Vamos olhar as alteraçoes que foram feitas no projeto.
 ### Usando BoloListComponent
 
 Para referência a branch utilizada é a [**topicos/t2/p3**](https://github.com/douglasfernandesjr/papAngular/tree/topicos/t2/p3).
+
+Para ver as alteraçoes veja o [DIFF das alteraçoes](https://github.com/douglasfernandesjr/papAngular/compare/topicos/t2/p2...topicos/t2/p3)
 
 Fiz algumas alterações para utilizar o boloList:
 
