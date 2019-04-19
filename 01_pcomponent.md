@@ -22,5 +22,26 @@ E vamos criar o primeiro _component_
 
 O resultado está na branch **topicos/t2/p2**.
 
-Para mais informações sobre `ng generate` [acesse a documentação oficinal](https://github.com/angular/angular-cli/wiki/generate){:target="_blank"}
+Para mais informações sobre `ng generate` [acesse a documentação oficinal](https://github.com/angular/angular-cli/wiki/generate)
+
+### BoloListComponent
+
+Para referência a branch utilizada é a **topicos/t2/p2**.
+
+Vamos olhar as alteraçoes que foram feitas no projeto.
+
+1. Criação da pasta para o component `bolo-list`
+2. Criação dos arquivos do component
+   _bolo-list.component.css
+   _bolo-list.component.html
+   _bolo-list.component.spec.ts
+   _bolo-list.component.ts
+3. Alteração do `app.module.ts`, para adicionar a declaração do component
+```
+ declarations: [
+    AppComponent,
+    BoloListComponent *Linha nova!!!*
+  ],
+```
+
 
