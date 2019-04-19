@@ -1,6 +1,6 @@
 # Primeiro Component !
 
-Para referência a branch utilizada é a **topicos/t2/p1**.
+Para referência a branch utilizada é a [**topicos/t2/p1**](https://github.com/douglasfernandesjr/papAngular/tree/topicos/t2/p1).
 
 Vamos criar o nosso primeiro componente, uma listagem de bolos. Todo código precisar estar dentro da pasta _`src\app`_.
 
@@ -20,13 +20,13 @@ E vamos criar o primeiro _component_
 
 `ng generate component boloList` OU `ng g c boloList`
 
-O resultado está na branch **topicos/t2/p2**.
+O resultado está na branch [**topicos/t2/p2**](https://github.com/douglasfernandesjr/papAngular/tree/topicos/t2/p2).
 
 Para mais informações sobre `ng generate` [acesse a documentação oficinal](https://github.com/angular/angular-cli/wiki/generate)
 
 ### BoloListComponent
 
-Para referência a branch utilizada é a **[topicos/t2/p2]**(https://github.com/douglasfernandesjr/papAngular/tree/topicos/t2/p3).
+Para referência a branch utilizada é a [**topicos/t2/p2**](https://github.com/douglasfernandesjr/papAngular/tree/topicos/t2/p2).
 
 Vamos olhar as alteraçoes que foram feitas no projeto.
 
