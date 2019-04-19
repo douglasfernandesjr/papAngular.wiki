@@ -54,7 +54,7 @@ Fiz algumas alterações para utilizar o boloList:
 2. `bolo-list.component.html` para colocar o template para exibição e manipulação das variáveis. [Para ajudar veja](https://angular.io/guide/cheatsheet).
 3. `app.module.ts` como foi usado o `ngModel` para realizar fazer o bind de variaveis, precisamos importar o `FormsModule`. 
 
-Neste exempo é possível ver como algumas formas de manipulação a exibição de variáveris.
+Neste exempo é possível ver algumas formas de manipulação a exibição de variáveis.
 - Através do  `{{}}` podemos exibir variáveis.
 - Através do `*ngFor` e `*ngIf` podemos manipular a exibição dos elementos.
 - Através do `[]` podemos manipular propriedades dos elementos HTML.
