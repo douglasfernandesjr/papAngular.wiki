@@ -22,4 +22,5 @@ E vamos criar o primeiro _component_
 
 O resultado está na branch **topicos/t2/p2**.
 
-Para mais informações sobre `ng generate` [acesse a documentação oficinal](https://github.com/angular/angular-cli/wiki/generate)
+Para mais informações sobre `ng generate` [acesse a documentação oficinal](https://github.com/angular/angular-cli/wiki/generate){:target="_blank"}
+
