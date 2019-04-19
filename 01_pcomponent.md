@@ -26,7 +26,7 @@ Para mais informações sobre `ng generate` [acesse a documentação oficinal](h
 
 ### BoloListComponent
 
-Para referência a branch utilizada é a **topicos/t2/p2**.
+Para referência a branch utilizada é a **[topicos/t2/p2]**(https://github.com/douglasfernandesjr/papAngular/tree/topicos/t2/p3).
 
 Vamos olhar as alteraçoes que foram feitas no projeto.
 
@@ -46,7 +46,7 @@ Vamos olhar as alteraçoes que foram feitas no projeto.
 
 ### Usando BoloListComponent
 
-Para referência a branch utilizada é a **topicos/t2/p3**.
+Para referência a branch utilizada é a [**topicos/t2/p3**](https://github.com/douglasfernandesjr/papAngular/tree/topicos/t2/p3).
 
 Fiz algumas alterações para utilizar o boloList:
 
