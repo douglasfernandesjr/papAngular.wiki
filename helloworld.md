@@ -50,7 +50,9 @@ E para executar o projeto:
 
 A branch final é **topicos/t1/p2**, para mais informações sobre cada arquivo criado veja [aqui](https://angular.io/guide/quickstart).
 
-[Projeto Criado](imgs/novoprojeto.png)
+![Projeto Criado](imgs/novoprojeto.png)
+
+![alt text](http://url/to/img.png)
 
 Nos próximos tópicos iremos abordar melhor o que cada detalhe de um projeto Angular.
 
