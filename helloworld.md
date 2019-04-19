@@ -30,6 +30,16 @@ Então para criarmos um novo projeto usamos:
 
 `ng new projeto`
 
+Será perguntado quais configuraçoes padrões devem ser usadas na criação do projeto.
+
+Para : `Would you like to add  Angular routing?`
+Digite `y` e pressione **Enter**
+
+Para : `Which stylesheet format would you like to use?`
+Escolhar `CSS` e pressione **Enter**
+
+`ng` é a formar de usar o [@angular/cli](https://github.com/angular/angular-cli/wiki).
+
 E para executar o projeto:
 
 `cd projeto`
