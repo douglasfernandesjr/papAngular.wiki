@@ -32,16 +32,24 @@ Vamos olhar as alteraçoes que foram feitas no projeto.
 
 1. Criação da pasta para o component `bolo-list`
 2. Criação dos arquivos do component
-   _ bolo-list.component.css
-   _ bolo-list.component.html
-   _ bolo-list.component.spec.ts
-   _ bolo-list.component.ts
+   - `bolo-list.component.css` *CSS* do component.
+   - `bolo-list.component.html` template html do componente [Para ajudar veja](https://angular.io/guide/cheatsheet).
+   - `bolo-list.component.spec.ts` arquivo para teste unitário.
+   - `bolo-list.component.ts` arquivo principal do componente, escrito em [TypeScript](https://www.typescriptlang.org/docs/home.html).
 3. Alteração do `app.module.ts`, para adicionar a declaração do component
 ```
  declarations: [
     AppComponent,
-    BoloListComponent *Linha nova!!!*
+    BoloListComponent //Linha nova!!!
   ],
 ```
 
+### Usando BoloListComponent
 
+Para referência a branch utilizada é a **topicos/t2/p3**.
+
+Fiz algumas alterações para utilizar o boloList:
+
+1. `bolo-list.component.ts` para adicionar as variáveis que serão utilizadas, e inicializei elas em locais distintos. (Sobre o ciclo de vída do angular)[https://angular.io/guide/lifecycle-hooks].
+2. `bolo-list.component.html` para colocar o template para exibição e manipulação das variáveis. [Para ajudar veja](https://angular.io/guide/cheatsheet).
+3. `app.module.ts` como foi usado o `ngModel` para realizar fazer o bind de variaveis, precisamos importar o `FormsModule`. 
