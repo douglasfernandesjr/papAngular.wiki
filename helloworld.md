@@ -10,19 +10,21 @@ Para referência a branch utilizada é a **topicos/t1/p1**, esta é a branch vaz
 
 O primeiro passo é instalar o [Angular CLI](https://github.com/angular/angular-cli) globalmente, a versão usada pra a criação deste projeto foi a 7.3.8.
 
-## Para Instalar
+O AngularCLI, é a ferramenta para administrar um ambiente de desenvolvimento Angular através da linha de comando, CLI significa Command-line Interface.
+
+### Para Instalar
 
 Caso nunca tenha usado o angular, e precise instalar use o seguinte comando:
 
 `npm install -g @angular/cli`
 
-## Para Atualizar
+###  Para Atualizar
 
 Caso já tenha o angular, e queira atualizar para a última versão:
 
 `npm update -g @angular/cli`
 
-O AngularCLI, é a ferramenta para administrar um ambiente de desenvolvimento Angular através da linha de comando, CLI significa Command-line Interface.
+## Criando o projeto
 
 Então para criarmos um novo projeto usamos:
 
