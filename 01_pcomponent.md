@@ -32,10 +32,10 @@ Vamos olhar as alteraçoes que foram feitas no projeto.
 
 1. Criação da pasta para o component `bolo-list`
 2. Criação dos arquivos do component
-   _bolo-list.component.css
-   _bolo-list.component.html
-   _bolo-list.component.spec.ts
-   _bolo-list.component.ts
+   _ bolo-list.component.css
+   _ bolo-list.component.html
+   _ bolo-list.component.spec.ts
+   _ bolo-list.component.ts
 3. Alteração do `app.module.ts`, para adicionar a declaração do component
 ```
  declarations: [
