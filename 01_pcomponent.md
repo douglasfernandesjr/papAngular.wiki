@@ -50,7 +50,7 @@ Para referência a branch utilizada é a **topicos/t2/p3**.
 
 Fiz algumas alterações para utilizar o boloList:
 
-1. `bolo-list.component.ts` para adicionar as variáveis que serão utilizadas, e inicializei elas em locais distintos. (Sobre o ciclo de vída do angular)[https://angular.io/guide/lifecycle-hooks].
+1. `bolo-list.component.ts` para adicionar as variáveis que serão utilizadas, e inicializei elas em locais distintos. [Sobre o ciclo de vída do angula](https://angular.io/guide/lifecycle-hooks).
 2. `bolo-list.component.html` para colocar o template para exibição e manipulação das variáveis. [Para ajudar veja](https://angular.io/guide/cheatsheet).
 3. `app.module.ts` como foi usado o `ngModel` para realizar fazer o bind de variaveis, precisamos importar o `FormsModule`. 
 
