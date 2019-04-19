@@ -52,8 +52,6 @@ A branch final é **topicos/t1/p2**, para mais informações sobre cada arquivo 
 
 ![Projeto Criado](imgs/novoprojeto.png)
 
-![alt text](http://url/to/img.png)
-
 Nos próximos tópicos iremos abordar melhor o que cada detalhe de um projeto Angular.
 
 
