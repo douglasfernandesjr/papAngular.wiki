@@ -12,4 +12,14 @@ Vamos criar uma pasta para deixar organizado:
 
 `mkdir bolo`
 
-E vamos criar 
+depois
+
+`cd bolo`
+
+E vamos criar o primeiro _component_
+
+`ng generate component boloList` OU `ng g c boloList`
+
+O resultado está na branch **topicos/t2/p2**.
+
+Para mais informações sobre `ng generate` [acesse a documentação oficinal](https://github.com/angular/angular-cli/wiki/generate)
