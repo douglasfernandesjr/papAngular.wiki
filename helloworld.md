@@ -26,7 +26,7 @@ Caso já tenha o angular, e queira atualizar para a última versão:
 
 ## Criando o projeto
 
-__ `ng` é a formar de usar o [@angular/cli](https://github.com/angular/angular-cli/wiki). __
+_`ng` é a formar de usar o [@angular/cli](https://github.com/angular/angular-cli/wiki)._
 
 Então para criarmos um novo projeto usamos:
 
@@ -40,7 +40,7 @@ Digite `y` e pressione **Enter**
 Para : `Which stylesheet format would you like to use?`
 Escolhar `CSS` e pressione **Enter**
 
-
+Aguarde a criação do projeto...
 
 E para executar o projeto:
 
