@@ -8,7 +8,7 @@ Antes de iniciar algumas informações importantes:
 
 Para referência a branch utilizada é a **topicos/t1/p1**, esta é a branch vazia.
 
-O primeiro passo é instalar o [Angular CLI](https://github.com/angular/angular-cli) globalmente, a versão usada pra a criação deste projeto foi a 6.2.4.
+O primeiro passo é instalar o [Angular CLI](https://github.com/angular/angular-cli) globalmente, a versão usada pra a criação deste projeto foi a 7.3.8.
 
 `npm install -g @angular/cli`
 
