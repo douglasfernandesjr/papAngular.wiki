@@ -8,5 +8,5 @@ Bem Vindo(a) ao Passo a Passo  Angular!
 4. [Primeiro Serviço](https://github.com/douglasfernandesjr/papAngular/wiki/03_primeiroservice)
 5. [Primeiro Router](https://github.com/douglasfernandesjr/papAngular/wiki/04_primeirorouter)
 6. [Forms](https://github.com/douglasfernandesjr/papAngular/wiki/05_forms)
-
+7. [Security Routes](https://github.com/douglasfernandesjr/papAngular/wiki/06_routersecurity)
 
