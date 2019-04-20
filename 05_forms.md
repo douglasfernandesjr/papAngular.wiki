@@ -31,20 +31,18 @@ Para ver as alteraçoes veja o [DIFF das alteraçoes](https://github.com/douglas
 
 Para referência a branch utilizada é a [**topicos/t6/p1**](https://github.com/douglasfernandesjr/papAngular/tree/topicos/t6/p1).
 
-
 _Model Driven Forms_ é o modelo de formulário aonde as regras de validação são adicionadas dentro de um modelo feito através do [FormBuilder](https://angular.io/api/forms/FormBuilder).
 
 Para criar o formulário:
 1. Adicione a referência para o _ReactiveFormsModule_ no _CadastrosModule_
 3. Dentro da pasta do módulo cadastros:
    -  `ng g c modelDrive` 
-4. Defina o código padrão no _template-drive.component.ts_.
-5. Adicione o html do formulário no _template-drive.component.html_.
-6. Defina o _TemplateDriveComponent_ no _exports_ do _CadastrosModule_.
-7. Importe o _CadastrosModule_ no _AppModule_.
+4. Defina o código padrão no _model-drive.component.ts_.
+5. Adicione o html do formulário no _model-drive.component.html_.
+6. Defina o ModelDriveComponent no _exports_ do _CadastrosModule_.
 8. Adicione um novo item de router no _app-routing.module.ts_.
 9. Adicione a html da nova página no _pag-layout.component.html_.
 
-A branch com as alteraçoes é a [**topicos/t6/p1**](https://github.com/douglasfernandesjr/papAngular/tree/topicos/t6/p1).
+A branch com as alteraçoes é a [**topicos/t6/p2**](https://github.com/douglasfernandesjr/papAngular/tree/topicos/t6/p2).
 
-Para ver as alteraçoes veja o [DIFF das alteraçoes](https://github.com/douglasfernandesjr/papAngular/compare/topicos/t5/p1...topicos/t6/p1).
+Para ver as alteraçoes veja o [DIFF das alteraçoes](https://github.com/douglasfernandesjr/papAngular/compare/topicos/t6/p1...topicos/t6/p2).
