@@ -46,3 +46,25 @@ Para criar o formulário:
 A branch com as alteraçoes é a [**topicos/t6/p2**](https://github.com/douglasfernandesjr/papAngular/tree/topicos/t6/p2).
 
 Para ver as alteraçoes veja o [DIFF das alteraçoes](https://github.com/douglasfernandesjr/papAngular/compare/topicos/t6/p1...topicos/t6/p2).
+
+## Validador Async
+
+Para referência a branch utilizada é a [**topicos/t6/p2**](https://github.com/douglasfernandesjr/papAngular/tree/topicos/t6/p2).
+
+É possível criar validadores assíncronos, para criar validações que precisam de confirmação externa. Vamos criar um validador de CPF.
+
+Um validador Assíncrono tem o seguinte retorno: __Observable<{ [key: string]: any } | null>__
+- __{ [key: string]: any } => { 'cep': true }__: indica que que está inválido.
+- __null__ : indica que o campo está válido 
+
+Para criar o Validador:
+1. Adicione a referência para o _HttpClientModule_ no _CadastrosModule_
+3. Dentro da pasta do módulo cadastros:
+   -  `ng g s customValidators` 
+4. Defina o código do campo CEP no _model-drive.component.ts_.
+5. Adicione o html do formulário no _model-drive.component.html_.
+5. Adicione novo html do formulário no _model-drive.component.html_.
+
+A branch com as alteraçoes é a [**topicos/t6/p3**](https://github.com/douglasfernandesjr/papAngular/tree/topicos/t6/p3).
+
+Para ver as alteraçoes veja o [DIFF das alteraçoes](https://github.com/douglasfernandesjr/papAngular/compare/topicos/t6/p2...topicos/t6/p3).
