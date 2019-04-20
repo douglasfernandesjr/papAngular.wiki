@@ -1,6 +1,6 @@
 # Security Forms
 
-Para referência a branch utilizada é a [**topicos/t6/p1**](https://github.com/douglasfernandesjr/papAngular/tree/topicos/t6/p1).
+Para referência a branch utilizada é a [**topicos/t6/p3**](https://github.com/douglasfernandesjr/papAngular/tree/topicos/t6/p3).
 
 Vamos criar uma área interna restrita por uma página de login.
 
@@ -31,5 +31,5 @@ Fora do módulo de cadastro
 
 A branch com as alteraçoes é a [**topicos/t7/p1**](https://github.com/douglasfernandesjr/papAngular/tree/topicos/t7/p1).
 
-Para ver as alteraçoes veja o [DIFF das alteraçoes](https://github.com/douglasfernandesjr/papAngular/compare/topicos/t6/p1...topicos/t7/p1).
+Para ver as alteraçoes veja o [DIFF das alteraçoes](https://github.com/douglasfernandesjr/papAngular/compare/topicos/t6/p3...topicos/t7/p1).
 
