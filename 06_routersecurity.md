@@ -15,7 +15,7 @@ ng g s AdminGuard
 ng g s Auth
 ```
 
-Para ver as alteraçoes veja o [DIFF das alteraçoes](https://github.com/douglasfernandesjr/papAngular/compare/topicos/t6/p1...topicos/t7/p1).
+Para ver as alteraçoes veja o [DIFF das alteraçoes](https://github.com/douglasfernandesjr/papAngular/compare/topicos/t6/p3...topicos/t7/p1).
 
 As seguintes alterações foram feitas:
 1. Adicione o código necessário no _auth.service.ts_.
