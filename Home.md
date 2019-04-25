@@ -10,6 +10,6 @@ Bem Vindo(a) ao Passo a Passo  Angular!
 6. [Forms](https://github.com/douglasfernandesjr/papAngular/wiki/05_forms)
 7. [Security Routes](https://github.com/douglasfernandesjr/papAngular/wiki/06_routersecurity)
 ## Angular Material
-8. [Hello World](https://github.com/douglasfernandesjr/papAngular/wiki/material/00_inicio)
+8. [Hello World](https://github.com/douglasfernandesjr/papAngular/wiki/07_inicio)
 
 
