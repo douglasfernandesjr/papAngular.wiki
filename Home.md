@@ -11,5 +11,7 @@ Bem Vindo(a) ao Passo a Passo  Angular!
 7. [Security Routes](https://github.com/douglasfernandesjr/papAngular/wiki/06_routersecurity)
 ## Angular Material
 8. [Hello World](https://github.com/douglasfernandesjr/papAngular/wiki/07_iniciomaterial)
+## Angular Update
+9. [Ng Update](https://github.com/douglasfernandesjr/papAngular/wiki/08_ngupdate)
 
 
