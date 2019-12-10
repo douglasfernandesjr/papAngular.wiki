@@ -10,4 +10,4 @@
 ## Angular Material
 8. [Hello World](https://github.com/douglasfernandesjr/papAngular/wiki/07_iniciomaterial)
 ## Angular Update
-9. [Ng Update](https://github.com/douglasfernandesjr/papAngular/wiki/08_ngupdate)
+9. [ng update](https://github.com/douglasfernandesjr/papAngular/wiki/08_ngupdate)
