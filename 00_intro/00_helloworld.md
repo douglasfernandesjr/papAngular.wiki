@@ -14,15 +14,15 @@ O AngularCLI, é a ferramenta para administrar um ambiente de desenvolvimento An
 
 ### Para Instalar
 
-Caso nunca tenha usado o angular, e precise instalar use o seguinte comando:
+Caso nunca tenha usado o angular cli, e precise instalar use o seguinte comando:
 
 `npm install -g @angular/cli`
 
 ###  Para Atualizar
 
-Caso já tenha o angular, e queira atualizar para a última versão:
+Caso já tenha o angular cli, e queira atualizar para a última versão, utilize o mesmo comando:
 
-`npm update -g @angular/cli`
+`npm install -g @angular/cli`
 
 ## Criando o projeto
 
