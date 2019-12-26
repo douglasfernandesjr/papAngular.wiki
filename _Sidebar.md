@@ -13,3 +13,5 @@
 9. [ng update](https://github.com/douglasfernandesjr/papAngular/wiki/08_ngupdate)
 ## Angular Unit Testing
 10. [Ajustando o Unit Testing](https://github.com/douglasfernandesjr/papAngular/wiki/03_01_unit)
+## Boas Práticas em Projetos
+11. [Store pattern](https://github.com/douglasfernandesjr/papAngular/wiki/04_01_storepattern)
