@@ -22,5 +22,5 @@ Para completar o boloStoreService, a atualizar o boloListComponent para usá-lo,
 - `bolo-list.component.html` [DIFF](https://github.com/douglasfernandesjr/papAngular/compare/topicos/t11/p1...topicos/t11/p2#diff-cb7895fe43ceda45e33501ab882b5bad)
 - `bolo-list.component.ts` [DIFF](https://github.com/douglasfernandesjr/papAngular/compare/topicos/t11/p1...topicos/t11/p2#diff-7e9a74dcec66de596e6d99b1b56df79d)
 
-Branch Final: [**topicos/t11/p2**](https://github.com/douglasfernandesjr/papAngular/tree/topicos/11/p2) 
+Branch Final: [**topicos/t11/p2**](https://github.com/douglasfernandesjr/papAngular/tree/topicos/t11/p2) 
 Para ver as alteraçoes veja o [DIFF das alteraçoes](https://github.com/douglasfernandesjr/papAngular/compare/topicos/t11/p1...topicos/t11/p2)

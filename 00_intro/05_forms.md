@@ -51,7 +51,7 @@ Para ver as alteraçoes veja o [DIFF das alteraçoes](https://github.com/douglas
 
 Para referência a branch utilizada é a [**topicos/t6/p2**](https://github.com/douglasfernandesjr/papAngular/tree/topicos/t6/p2).
 
-É possível criar validadores assíncronos, para criar validações que precisam de confirmação externa. Vamos criar um validador de CPF.
+É possível criar validadores assíncronos, para criar validações que precisam de confirmação externa. Vamos criar um validador de CEP.
 
 Um validador Assíncrono tem o seguinte retorno: __Observable<{ [key: string]: any } | null>__
 - __{ [key: string]: any } => { 'cep': true }__: indica que que está inválido.
