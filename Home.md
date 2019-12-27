@@ -17,5 +17,6 @@ Bem Vindo(a) ao Passo a Passo  Angular!
 10. [Ajustando o Unit Testing](https://github.com/douglasfernandesjr/papAngular/wiki/03_01_unit)
 ## Boas Práticas em Projetos
 11. [Store pattern](https://github.com/douglasfernandesjr/papAngular/wiki/04_01_storepattern)
+12. [Exemplo](https://github.com/douglasfernandesjr/papAngular/wiki/04_02_exemplos)
 
 
