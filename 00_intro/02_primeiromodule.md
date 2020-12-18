@@ -32,7 +32,7 @@ A branch com as alteraçoes é a [**topicos/t3/p3**](https://github.com/douglasf
 Para ver as alteraçoes veja o [DIFF das alteraçoes](https://github.com/douglasfernandesjr/papAngular/compare/topicos/t3/p2...topicos/t3/p3)
 
 Agora que temos os componentes criados, precisamos exibido. Para isso fazemos as as seguintes alterações
-1. Alterar o _PaisesModule_ para exportar o _ListaPaisesComponent_.
+1. Alterar o _PaisesModule_ para exportar o _PaisesListComponent_.
 2. Alterar o _AppModule_ para importar o _PaisesModule_.
 3. Alterar o _app.component.html_ para exibir o `<app-paises-list></app-paises-list>`
 
